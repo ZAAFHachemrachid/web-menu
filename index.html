@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Touat Gym - Menu Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1 class="glitch" data-text="TOUAT GAMING">TOUAT GAMING</h1>
+            <p class="subtitle">Fuel Your Ambition • Master Your Nutrition</p>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+        <div class="container">
+            <div class="grid">
+                <div class="card" onclick="openLightbox(0)">
+                    <div class="card-image-wrapper">
+                        <img src="menu touat gym.png" alt="Touat Gym Menu 1">
+                    </div>
+                    <div class="card-content">
+                        <h3>Main Performance Menu</h3>
+                        <p>Optimized for strength and recovery.</p>
+                    </div>
+                </div>
+                <div class="card" onclick="openLightbox(1)">
+                    <div class="card-image-wrapper">
+                        <img src="menu touat gym2.png" alt="Touat Gym Menu 2">
+                    </div>
+                    <div class="card-content">
+                        <h3>Lean Gains Selection</h3>
+                        <p>Perfect balance of macros for definition.</p>
+                    </div>
+                </div>
+                <div class="card" onclick="openLightbox(2)">
+                    <div class="card-image-wrapper">
+                        <img src="menu touat gym3.png" alt="Touat Gym Menu 3">
+                    </div>
+                    <div class="card-content">
+                        <h3>Bulk & Power Guide</h3>
+                        <p>High calorie options for maximum fuel.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-btn">&times;</span>
+        <img id="lightbox-img" src="" alt="Enlarged Menu">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
